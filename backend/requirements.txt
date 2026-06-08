@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+requests
+feedparser
+beautifulsoup4
+transformers
+torch
+gtts
+sentence-transformers
+python-multipart
+passlib[bcrypt]
+pyjwt
